@@ -52,7 +52,7 @@ Siga os passos abaixo para rodar a API localmente:
 
 ```bash
 # Clone o repositório
-git clone https://github.com/ygorevaldt/gas-facil-api.git
+git clone https://github.com/allsilveira/agua-vida-api.git
 
 # Acesse a pasta do projeto
 cd gas-facil-api
