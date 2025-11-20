@@ -20,7 +20,7 @@ A Água Vida API está atualmente hospedada no render.com (plano gratuito). Devi
 
 ## ✨ Funcionalidades Disponíveis
 
-A API oferece diversas funcionalidades essenciais para o funcionamento do **Água VIda App**:
+A API oferece diversas funcionalidades essenciais para o funcionamento do **Água Vida App**:
 
 ### 🏠 Endereços (`/address`)
 
