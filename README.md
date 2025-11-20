@@ -55,7 +55,7 @@ Siga os passos abaixo para rodar a API localmente:
 git clone https://github.com/allsilveira/agua-vida-api.git
 
 # Acesse a pasta do projeto
-cd gas-facil-api
+cd agua-vida-api
 
 # Instale as dependências
 npm install
